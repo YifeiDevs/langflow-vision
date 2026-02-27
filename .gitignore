@@ -1,0 +1,7 @@
+config.yaml
+__pycache__
+temp
+backup
+icon.ico
+.venv
+mcp

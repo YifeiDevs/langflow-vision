@@ -1,0 +1,9 @@
+model_list:
+  - model_name: "*"
+    litellm_params:
+      model: "gpt-5.2"
+      api_key: "sk-..."
+      api_base: "https://xxx.openai.azure.com/openai/v1/"
+
+litellm_settings:
+  callbacks: ["litellm_mcp_patch.interceptor_instance"]
